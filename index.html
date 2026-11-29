@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ADUSCF — Adigrat University Christian Students' Fellowship</title>
+  <title>ADUCSF — Adigrat University Christian Students' Fellowship</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -62,9 +62,9 @@
     .brand { display: flex; align-items: center; gap: 0.7rem; cursor: pointer; }
 
     .brand-badge {
-      width: 42px; height: 42px; border-radius: 11px;
+      width: 44px; height: 44px; border-radius: 11px;
       background: linear-gradient(135deg, var(--primary), var(--accent));
-      color: #fff; font-weight: 800; font-size: 0.95rem;
+      color: #fff; font-weight: 800; font-size: 0.9rem;
       display: grid; place-items: center;
     }
 
@@ -162,6 +162,7 @@
     .alert { padding: 0.9rem 1rem; border-radius: 11px; font-size: 0.9rem; margin-bottom: 1rem; }
     .alert-success { background: var(--success-light); color: var(--success); border: 1px solid #86efac; }
     .alert-danger { background: var(--danger-light); color: var(--danger); border: 1px solid #fca5a5; }
+    .alert-warning { background: var(--warning-light); color: var(--warning); border: 1px solid #fcd34d; }
 
     .contact-item {
       display: flex; align-items: center; justify-content: space-between;
@@ -194,6 +195,21 @@
       display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
     }
 
+    .meta-strip {
+      margin-top: 1.25rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.95rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
     .hidden { display: none !important; }
   </style>
 </head>
@@ -201,9 +217,9 @@
   <header>
     <div class="nav-container">
       <div class="brand" onclick="navigate('home')">
-        <div class="brand-badge">ADUSCF</div>
+        <div class="brand-badge">ADUCSF</div>
         <div>
-          <div class="brand-title">ADUSCF</div>
+          <div class="brand-title">ADUCSF</div>
           <div class="brand-sub">Adigrat University Christian Students' Fellowship</div>
         </div>
       </div>
@@ -222,9 +238,9 @@
     <section id="page-home" class="page active">
       <div class="hero">
         <span class="hero-tag">Adigrat University • Fellowship Portal</span>
-        <h1>Welcome to ADUSCF Fellowship & Registration Hub</h1>
+        <h1>Welcome to ADUCSF Fellowship & Registration Hub</h1>
         <p>
-          Connect with fellowship teams, register as a new or continuing member, check fellowship retreat status,
+          Connect with fellowship teams, register once as a member, check fellowship retreat status,
           and reach GF advisors or ministry team leaders directly.
         </p>
         <div class="hero-actions">
@@ -238,7 +254,7 @@
         <div class="card">
           <h3>Fellowship Registration</h3>
           <p class="muted" style="margin-bottom: 1rem;">
-            Submit your student details and choose your preferred fellowship team or ministry.
+            One-time registration per person. Submit your student details and choose your preferred team or ministry.
           </p>
           <button class="btn btn-primary btn-sm" onclick="navigate('register')">Open Form</button>
         </div>
@@ -265,21 +281,26 @@
 
       <div class="telegram-banner">
         <div>
-          <h3 style="color: #fff; margin-bottom: 0.2rem;">Join Official ADUSCF Telegram Group</h3>
+          <h3 style="color: #fff; margin-bottom: 0.2rem;">Join Official ADUCSF Telegram Group</h3>
           <p style="font-size: 0.88rem; opacity: 0.95;">Stay updated with announcements, programs, and fellowship news.</p>
         </div>
         <a class="btn btn-light" href="https://t.me/httpaducsf" target="_blank" rel="noopener noreferrer">
           Open Telegram (@httpaducsf)
         </a>
       </div>
+
+      <div class="meta-strip">
+        <span><strong>ADUCSF Portal</strong> • Private Admin Records Enabled</span>
+        <span><strong>Last Maintenance Update:</strong> <span id="home-maintenance-date">Loading...</span></span>
+      </div>
     </section>
 
     <!-- MEMBER REGISTRATION PAGE -->
     <section id="page-register" class="page">
       <div class="card" style="max-width: 680px; margin: 0 auto;">
-        <h2>Fellowship Member Registration</h2>
+        <h2>ADUCSF Fellowship Member Registration</h2>
         <p class="muted" style="margin-bottom: 1.25rem;">
-          Fill out your details below to register in the ADUSCF Realtime Database.
+          Each person can register only once. Duplicate phone numbers or full names are automatically blocked.
         </p>
 
         <div id="member-alert"></div>
@@ -346,7 +367,7 @@
     <section id="page-retreat" class="page">
       <div class="card" style="max-width: 720px; margin: 0 auto;">
         <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 0.75rem;">
-          <h2 style="margin-bottom: 0;">Fellowship Retreat Registration</h2>
+          <h2 style="margin-bottom: 0;">ADUCSF Retreat Registration</h2>
           <span id="retreat-status-badge" class="pill pill-closed">Checking...</span>
         </div>
 
@@ -357,15 +378,12 @@
 
         <div id="retreat-open-box" class="hidden">
           <div class="payment-box">
-            <h3>Payment Details</h3>
+            <h3>Payment Details (CBE Only)</h3>
             <div class="payment-row">
-              <strong>CBE Account Name:</strong> Adigrat Unveristy christian student fellowship
+              <strong>CBE Account Name:</strong> Marha Bayu and Abiselom Netsanet
             </div>
             <div class="payment-row">
               <strong>CBE Account Number:</strong> <code>1000743110491</code>
-            </div>
-            <div class="payment-row">
-              <strong>Telebirr:</strong> <a class="phone-link" href="tel:0940099962">0940099962</a>
             </div>
           </div>
 
@@ -392,9 +410,7 @@
               <div class="form-group">
                 <label for="rMethod">Payment Method *</label>
                 <select id="rMethod" required>
-                  <option value="">Select payment method</option>
-                  <option value="CBE">CBE (1000743110491)</option>
-                  <option value="Telebirr">Telebirr (0940099962)</option>
+                  <option value="CBE" selected>CBE (1000743110491)</option>
                 </select>
               </div>
               <div class="form-group">
@@ -440,15 +456,12 @@
         <div class="card">
           <h2>Payment Details & Telegram</h2>
           <div class="payment-box" style="margin-top: 0.65rem;">
-            <h3>Bank & Mobile Payment</h3>
+            <h3>Bank Payment (CBE)</h3>
             <div class="payment-row">
-              <strong>CBE Account Name:</strong> Adigrat Unveristy christian student fellowship
+              <strong>CBE Account Name:</strong> Marha Bayu and Abiselom Netsanet
             </div>
             <div class="payment-row">
               <strong>CBE Account Number:</strong> <code>1000743110491</code>
-            </div>
-            <div class="payment-row">
-              <strong>Telebirr:</strong> <a class="phone-link" href="tel:0940099962">0940099962</a>
             </div>
           </div>
 
@@ -462,7 +475,7 @@
 
       <div class="card">
         <h2>Team Leaders</h2>
-        <p class="muted" style="margin-bottom: 0.85rem;">Direct phone contacts for ADUSCF ministry team leaders:</p>
+        <p class="muted" style="margin-bottom: 0.85rem;">Direct phone contacts for ADUCSF ministry team leaders:</p>
         <div class="grid-3">
           <div class="card" style="box-shadow: none; background: var(--surface-soft);">
             <h3>Evangelism Mobilizers Team</h3>
@@ -527,12 +540,12 @@
       </div>
     </section>
 
-    <!-- ADMIN DASHBOARD PAGE -->
+    <!-- ADMIN DASHBOARD PAGE (ONLY PLACE WHERE REGISTERED RECORDS ARE SHOWN) -->
     <section id="page-admin" class="page">
       <div id="admin-login-card" class="card" style="max-width: 440px; margin: 0 auto;">
-        <h2>Admin Dashboard Login</h2>
+        <h2>ADUCSF Admin Dashboard Login</h2>
         <p class="muted" style="margin-bottom: 1rem;">
-          Enter the admin password to manage retreat registration status and view database records.
+          Only authorized admin can view registered members, counts, and retreat records.
         </p>
         <div id="admin-login-alert"></div>
         <form id="adminLoginForm">
@@ -548,8 +561,8 @@
         <div class="card" style="margin-bottom: 1.25rem;">
           <div style="display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;">
             <div>
-              <h2>Admin Controls</h2>
-              <p class="muted">Toggle Retreat Registration when a retreat program is active or closed.</p>
+              <h2>ADUCSF Admin Controls</h2>
+              <p class="muted">Private view of registered counts, records, retreat toggle, and maintenance updates.</p>
             </div>
             <button class="btn btn-outline" style="color: var(--danger); border-color: var(--danger);" onclick="logoutAdmin()">
               Lock Dashboard
@@ -567,6 +580,14 @@
             </div>
           </div>
 
+          <div style="margin-top: 0.9rem; padding: 1rem; border-radius: 12px; background: var(--surface-soft); display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;">
+            <div>
+              <strong>Last Maintenance Update:</strong>
+              <span id="admin-maintenance-date" class="muted" style="margin-left: 0.35rem;">Loading...</span>
+            </div>
+            <button class="btn btn-primary btn-sm" onclick="recordMaintenanceUpdate()">Record Maintenance Update Now</button>
+          </div>
+
           <div class="stats-grid" style="margin-top: 1.1rem; margin-bottom: 0;">
             <div class="stat-box">
               <div class="muted">Registered Members</div>
@@ -576,47 +597,53 @@
               <div class="muted">Retreat Registrants</div>
               <div class="stat-num" id="stat-retreat">0</div>
             </div>
+            <div class="stat-box">
+              <div class="muted">Total Unique Registered</div>
+              <div class="stat-num" id="stat-total-unique">0</div>
+            </div>
           </div>
         </div>
 
         <div class="card" style="margin-bottom: 1.25rem;">
-          <h2>Registered Members (Realtime Database)</h2>
+          <h2>Registered Members (Admin Only)</h2>
           <div class="table-wrap">
             <table>
               <thead>
                 <tr>
+                  <th>#</th>
                   <th>Full Name</th>
                   <th>Phone</th>
                   <th>Gender</th>
                   <th>Department</th>
                   <th>Year</th>
                   <th>Team</th>
-                  <th>Time</th>
+                  <th>Registered At</th>
                 </tr>
               </thead>
               <tbody id="members-tbody">
-                <tr><td colspan="7" class="muted">No member records loaded yet.</td></tr>
+                <tr><td colspan="8" class="muted">Unlock admin to view records.</td></tr>
               </tbody>
             </table>
           </div>
         </div>
 
         <div class="card">
-          <h2>Retreat Registrants (Realtime Database)</h2>
+          <h2>Retreat Registrants (Admin Only)</h2>
           <div class="table-wrap">
             <table>
               <thead>
                 <tr>
+                  <th>#</th>
                   <th>Full Name</th>
                   <th>Phone</th>
                   <th>Department & Year</th>
                   <th>Payment Method</th>
                   <th>Reference</th>
-                  <th>Time</th>
+                  <th>Registered At</th>
                 </tr>
               </thead>
               <tbody id="retreat-tbody">
-                <tr><td colspan="6" class="muted">No retreat registrations yet.</td></tr>
+                <tr><td colspan="7" class="muted">Unlock admin to view records.</td></tr>
               </tbody>
             </table>
           </div>
@@ -632,6 +659,14 @@
     let isRetreatOpen = false;
     let isAdminAuthenticated = false;
 
+    function normalizePhone(phone) {
+      return String(phone || "").replace(/\D+/g, "").replace(/^251/, "0");
+    }
+
+    function normalizeName(name) {
+      return String(name || "").trim().toLowerCase().replace(/\s+/g, " ");
+    }
+
     window.navigate = function (pageName) {
       document.querySelectorAll(".page").forEach((p) => p.classList.remove("active"));
       document.querySelectorAll(".nav-btn").forEach((b) => b.classList.remove("active"));
@@ -641,11 +676,18 @@
       if (targetPage) targetPage.classList.add("active");
       if (targetBtn) targetBtn.classList.add("active");
 
+      if (pageName === "home") {
+        fetchRetreatStatus();
+        fetchMaintenanceDate();
+      }
       if (pageName === "retreat") {
         fetchRetreatStatus();
       }
-      if (pageName === "admin" && isAdminAuthenticated) {
-        loadAdminData();
+      if (pageName === "admin") {
+        fetchMaintenanceDate();
+        if (isAdminAuthenticated) {
+          loadAdminData();
+        }
       }
       window.scrollTo({ top: 0, behavior: "smooth" });
     };
@@ -692,14 +734,42 @@
           const val = await res.json();
           isRetreatOpen = Boolean(val);
         }
-      } catch (_) {
-        // Keep current state on network hiccup
-      } finally {
-        renderRetreatState();
-      }
+      } catch (_) {}
+      renderRetreatState();
     }
 
-    // Member Form Submit
+    async function fetchMaintenanceDate() {
+      try {
+        const res = await fetchWithTimeout(`${DB_URL}/settings/lastMaintenance.json`);
+        let text = "Not recorded yet";
+        if (res.ok) {
+          const val = await res.json();
+          if (val) text = formatDate(val);
+        }
+        const homeEl = document.getElementById("home-maintenance-date");
+        const adminEl = document.getElementById("admin-maintenance-date");
+        if (homeEl) homeEl.textContent = text;
+        if (adminEl) adminEl.textContent = text;
+      } catch (_) {}
+    }
+
+    window.recordMaintenanceUpdate = async function () {
+      const nowIso = new Date().toISOString();
+      try {
+        const res = await fetchWithTimeout(`${DB_URL}/settings/lastMaintenance.json`, {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(nowIso)
+        });
+        if (!res.ok) throw new Error("Status " + res.status);
+        await fetchMaintenanceDate();
+        alert("Maintenance update timestamp saved.");
+      } catch (err) {
+        alert("Failed to save maintenance date: " + err.message);
+      }
+    };
+
+    // Member Form Submit with Duplicate Check
     document.getElementById("memberForm").addEventListener("submit", async (e) => {
       e.preventDefault();
       const alertBox = document.getElementById("member-alert");
@@ -707,31 +777,49 @@
       const originalText = submitBtn.textContent;
 
       submitBtn.disabled = true;
-      submitBtn.textContent = "Submitting...";
+      submitBtn.textContent = "Checking & Submitting...";
       alertBox.innerHTML = "";
 
-      const payload = {
-        fullName: document.getElementById("mFullName").value.trim(),
-        phone: document.getElementById("mPhone").value.trim(),
-        gender: document.getElementById("mGender").value,
-        department: document.getElementById("mDepartment").value.trim(),
-        year: document.getElementById("mYear").value,
-        team: document.getElementById("mTeam").value,
-        createdAt: new Date().toISOString()
-      };
+      const fullName = document.getElementById("mFullName").value.trim();
+      const phone = document.getElementById("mPhone").value.trim();
+      const normPhone = normalizePhone(phone);
+      const normName = normalizeName(fullName);
 
       try {
+        const existingRes = await fetchWithTimeout(`${DB_URL}/members.json`);
+        const existingData = (existingRes.ok ? await existingRes.json() : {}) || {};
+        const existingList = Object.values(existingData);
+
+        const isDuplicate = existingList.some((item) => {
+          const samePhone = normPhone && normalizePhone(item.phone) === normPhone;
+          const sameName = normName && normalizeName(item.fullName) === normName;
+          return samePhone || sameName;
+        });
+
+        if (isDuplicate) {
+          alertBox.innerHTML = `<div class="alert alert-warning"><strong>Already Registered:</strong> A member with this phone number or full name is already registered. Duplicate registration is not allowed.</div>`;
+          return;
+        }
+
+        const payload = {
+          fullName,
+          phone,
+          gender: document.getElementById("mGender").value,
+          department: document.getElementById("mDepartment").value.trim(),
+          year: document.getElementById("mYear").value,
+          team: document.getElementById("mTeam").value,
+          createdAt: new Date().toISOString()
+        };
+
         const res = await fetchWithTimeout(`${DB_URL}/members.json`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify(payload)
         });
 
-        if (!res.ok) {
-          throw new Error(`Server responded with status ${res.status}`);
-        }
+        if (!res.ok) throw new Error(`Server responded with status ${res.status}`);
 
-        alertBox.innerHTML = `<div class="alert alert-success">Registration submitted successfully! Welcome to ADUSCF.</div>`;
+        alertBox.innerHTML = `<div class="alert alert-success">Registration submitted successfully! Welcome to ADUCSF.</div>`;
         e.target.reset();
         if (isAdminAuthenticated) loadAdminData();
       } catch (err) {
@@ -745,7 +833,7 @@
       }
     });
 
-    // Retreat Form Submit
+    // Retreat Form Submit with Duplicate Check
     document.getElementById("retreatForm").addEventListener("submit", async (e) => {
       e.preventDefault();
       const alertBox = document.getElementById("retreat-alert");
@@ -759,27 +847,45 @@
       }
 
       submitBtn.disabled = true;
-      submitBtn.textContent = "Submitting...";
+      submitBtn.textContent = "Checking & Submitting...";
 
-      const payload = {
-        fullName: document.getElementById("rFullName").value.trim(),
-        phone: document.getElementById("rPhone").value.trim(),
-        departmentAndYear: document.getElementById("rDepartment").value.trim(),
-        paymentMethod: document.getElementById("rMethod").value,
-        txRef: document.getElementById("rTxRef").value.trim(),
-        createdAt: new Date().toISOString()
-      };
+      const fullName = document.getElementById("rFullName").value.trim();
+      const phone = document.getElementById("rPhone").value.trim();
+      const normPhone = normalizePhone(phone);
+      const normName = normalizeName(fullName);
 
       try {
+        const existingRes = await fetchWithTimeout(`${DB_URL}/retreatRegistrations.json`);
+        const existingData = (existingRes.ok ? await existingRes.json() : {}) || {};
+        const existingList = Object.values(existingData);
+
+        const isDuplicate = existingList.some((item) => {
+          const samePhone = normPhone && normalizePhone(item.phone) === normPhone;
+          const sameName = normName && normalizeName(item.fullName) === normName;
+          return samePhone || sameName;
+        });
+
+        if (isDuplicate) {
+          alertBox.innerHTML = `<div class="alert alert-warning"><strong>Already Registered for Retreat:</strong> This phone number or full name has already been registered for the retreat.</div>`;
+          return;
+        }
+
+        const payload = {
+          fullName,
+          phone,
+          departmentAndYear: document.getElementById("rDepartment").value.trim(),
+          paymentMethod: document.getElementById("rMethod").value,
+          txRef: document.getElementById("rTxRef").value.trim(),
+          createdAt: new Date().toISOString()
+        };
+
         const res = await fetchWithTimeout(`${DB_URL}/retreatRegistrations.json`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify(payload)
         });
 
-        if (!res.ok) {
-          throw new Error(`Server responded with status ${res.status}`);
-        }
+        if (!res.ok) throw new Error(`Server responded with status ${res.status}`);
 
         alertBox.innerHTML = `<div class="alert alert-success">Retreat registration recorded! Please keep your payment reference safe.</div>`;
         e.target.reset();
@@ -807,6 +913,7 @@
         input.value = "";
         document.getElementById("admin-login-card").classList.add("hidden");
         document.getElementById("admin-panel").classList.remove("hidden");
+        fetchMaintenanceDate();
         loadAdminData();
       } else {
         alertBox.innerHTML = `<div class="alert alert-danger">Incorrect admin password.</div>`;
@@ -817,6 +924,8 @@
       isAdminAuthenticated = false;
       document.getElementById("admin-panel").classList.add("hidden");
       document.getElementById("admin-login-card").classList.remove("hidden");
+      document.getElementById("members-tbody").innerHTML = `<tr><td colspan="8" class="muted">Unlock admin to view records.</td></tr>`;
+      document.getElementById("retreat-tbody").innerHTML = `<tr><td colspan="7" class="muted">Unlock admin to view records.</td></tr>`;
     };
 
     window.setRetreatOpen = async function (open) {
@@ -849,6 +958,7 @@
     }
 
     async function loadAdminData() {
+      if (!isAdminAuthenticated) return;
       try {
         const [mRes, rRes] = await Promise.all([
           fetchWithTimeout(`${DB_URL}/members.json`),
@@ -859,11 +969,23 @@
         const rData = (rRes.ok ? await rRes.json() : {}) || {};
 
         const mRows = Object.values(mData).reverse();
+        const rRows = Object.values(rData).reverse();
+
+        const uniqueKeys = new Set();
+        [...mRows, ...rRows].forEach((person) => {
+          const key = normalizePhone(person.phone) || normalizeName(person.fullName);
+          if (key) uniqueKeys.add(key);
+        });
+
         document.getElementById("stat-members").textContent = mRows.length;
+        document.getElementById("stat-retreat").textContent = rRows.length;
+        document.getElementById("stat-total-unique").textContent = uniqueKeys.size;
+
         const mBody = document.getElementById("members-tbody");
         mBody.innerHTML = mRows.length
-          ? mRows.map((m) => `
+          ? mRows.map((m, idx) => `
               <tr>
+                <td>${idx + 1}</td>
                 <td>${escapeHtml(m.fullName)}</td>
                 <td>${escapeHtml(m.phone)}</td>
                 <td>${escapeHtml(m.gender)}</td>
@@ -872,14 +994,13 @@
                 <td>${escapeHtml(m.team)}</td>
                 <td>${escapeHtml(formatDate(m.createdAt))}</td>
               </tr>`).join("")
-          : `<tr><td colspan="7" class="muted">No member records yet.</td></tr>`;
+          : `<tr><td colspan="8" class="muted">No member records yet.</td></tr>`;
 
-        const rRows = Object.values(rData).reverse();
-        document.getElementById("stat-retreat").textContent = rRows.length;
         const rBody = document.getElementById("retreat-tbody");
         rBody.innerHTML = rRows.length
-          ? rRows.map((r) => `
+          ? rRows.map((r, idx) => `
               <tr>
+                <td>${idx + 1}</td>
                 <td>${escapeHtml(r.fullName)}</td>
                 <td>${escapeHtml(r.phone)}</td>
                 <td>${escapeHtml(r.departmentAndYear)}</td>
@@ -887,14 +1008,14 @@
                 <td>${escapeHtml(r.txRef)}</td>
                 <td>${escapeHtml(formatDate(r.createdAt))}</td>
               </tr>`).join("")
-          : `<tr><td colspan="6" class="muted">No retreat registrations yet.</td></tr>`;
+          : `<tr><td colspan="7" class="muted">No retreat registrations yet.</td></tr>`;
       } catch (err) {
         console.error("Failed to load admin data:", err);
       }
     }
 
-    // Initial load
     fetchRetreatStatus();
+    fetchMaintenanceDate();
   </script>
 </body>
 </html>
