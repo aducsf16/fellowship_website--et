@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ADU — Adigrat University Christian Students' Fellowship</title>
+  <title>ADUCSF — Adigrat University Christian Students' Fellowship</title>
   <meta name="description" content="Official portal of ADUCSF (Adigrat University Christian Students' Fellowship) — Member registration, fellowship retreat registration, ministry team leaders, and GF contacts." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #030711;
-      --bg-secondary: #071126;
-      --surface: #0a152e;
-      --surface-soft: #0f1f42;
+      --bg: #040812;
+      --bg-secondary: #081024;
+      --surface: #0b1630;
+      --surface-soft: #102044;
       --primary: #2563eb;
       --primary-bright: #3b82f6;
       --orange: #f97316;
@@ -27,19 +27,16 @@
       --warning-light: rgba(245, 158, 11, 0.16);
       --text: #f8fafc;
       --muted: #94a3b8;
-      --border: rgba(59, 130, 246, 0.24);
+      --border: rgba(59, 130, 246, 0.22);
       --radius: 14px;
-      --shadow: 0 18px 40px -10px rgba(0, 0, 0, 0.72);
+      --shadow: 0 16px 36px -8px rgba(0, 0, 0, 0.65);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: 'Inter', system-ui, -apple-system, sans-serif;
-      background:
-        radial-gradient(circle at 82% 14%, rgba(249, 115, 22, 0.16), transparent 34%),
-        radial-gradient(circle at 15% 10%, rgba(37, 99, 235, 0.26), transparent 45%),
-        linear-gradient(180deg, #050c1d 0%, #030712 60%, #010308 100%);
+      background: radial-gradient(circle at top right, #0c1f4a 0%, #050b1a 48%, #02040a 100%);
       color: var(--text);
       line-height: 1.6;
       min-height: 100vh;
@@ -49,7 +46,7 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(3, 7, 18, 0.92);
+      background: rgba(4, 8, 18, 0.9);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
@@ -72,7 +69,7 @@
       background: linear-gradient(135deg, var(--primary), var(--orange));
       color: #fff; font-weight: 800; font-size: 0.88rem;
       display: grid; place-items: center;
-      box-shadow: 0 4px 16px rgba(249, 115, 22, 0.35);
+      box-shadow: 0 4px 14px rgba(249, 115, 22, 0.35);
     }
 
     .brand-title { font-weight: 800; font-size: 1.08rem; color: var(--primary-bright); }
@@ -106,48 +103,36 @@
     .hero {
       position: relative;
       overflow: hidden;
-      background: linear-gradient(135deg, #040917 0%, #091e4a 52%, #113278 100%);
+      background: linear-gradient(135deg, #060d1f 0%, #0b245b 55%, #133884 100%);
       border: 1px solid rgba(59, 130, 246, 0.35);
-      color: #fff; border-radius: 20px; padding: 2.45rem 1.85rem;
+      color: #fff; border-radius: 20px; padding: 2.4rem 1.85rem;
       box-shadow: var(--shadow); margin-bottom: 1.75rem;
     }
 
     .hero::after {
       content: "";
       position: absolute;
-      right: -55px;
-      top: -55px;
-      width: 230px;
-      height: 230px;
+      right: -60px;
+      top: -60px;
+      width: 240px;
+      height: 240px;
       border-radius: 50%;
-      border: 20px solid rgba(249, 115, 22, 0.52);
-      pointer-events: none;
-    }
-
-    .hero::before {
-      content: "";
-      position: absolute;
-      left: -45px;
-      bottom: -65px;
-      width: 170px;
-      height: 170px;
-      border-radius: 50%;
-      border: 14px solid rgba(249, 115, 22, 0.35);
+      border: 18px solid rgba(249, 115, 22, 0.45);
       pointer-events: none;
     }
 
     .hero-tag {
       display: inline-block; background: var(--orange-soft);
-      border: 1px solid rgba(249, 115, 22, 0.5);
+      border: 1px solid rgba(249, 115, 22, 0.45);
       color: #fdba74;
       padding: 0.3rem 0.85rem; border-radius: 999px;
       font-size: 0.78rem; font-weight: 700; margin-bottom: 0.9rem;
-      letter-spacing: 0.03em; position: relative; z-index: 2;
+      letter-spacing: 0.03em;
     }
 
-    .hero h1 { font-size: clamp(1.65rem, 3.6vw, 2.45rem); font-weight: 800; line-height: 1.2; margin-bottom: 0.75rem; color: #60a5fa; position: relative; z-index: 2; }
+    .hero h1 { font-size: clamp(1.65rem, 3.6vw, 2.45rem); font-weight: 800; line-height: 1.2; margin-bottom: 0.75rem; color: #60a5fa; }
     .hero h1 span { color: var(--orange); }
-    .hero p { max-width: 720px; color: #cbd5e1; font-size: 0.98rem; margin-bottom: 1.45rem; position: relative; z-index: 2; }
+    .hero p { max-width: 720px; color: #cbd5e1; font-size: 0.98rem; margin-bottom: 1.45rem; }
     .hero-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; position: relative; z-index: 2; }
 
     .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
@@ -173,7 +158,7 @@
     .btn-primary:hover:not(:disabled) { background: #1d4ed8; }
     .btn-orange { background: var(--orange); color: #fff; box-shadow: 0 4px 14px rgba(249, 115, 22, 0.35); }
     .btn-orange:hover:not(:disabled) { background: var(--orange-hover); }
-    .btn-outline { background: rgba(7, 17, 38, 0.65); border: 1px solid rgba(96, 165, 250, 0.45); color: #fff; }
+    .btn-outline { background: rgba(15, 23, 42, 0.55); border: 1px solid rgba(96, 165, 250, 0.45); color: #fff; }
     .btn-outline:hover { background: var(--surface-soft); border-color: var(--orange); }
     .btn-success { background: #16a34a; color: #fff; }
     .btn-danger { background: #dc2626; color: #fff; }
@@ -187,19 +172,61 @@
 
     .pill-open { background: var(--success-light); color: #4ade80; border: 1px solid rgba(74, 222, 128, 0.35); }
     .pill-closed { background: var(--danger-light); color: #f87171; border: 1px solid rgba(248, 113, 113, 0.35); }
-    .pill-orange { background: var(--orange-soft); color: #fdba74; border: 1px solid rgba(249, 115, 22, 0.45); }
+    .pill-orange { background: var(--orange-soft); color: #fdba74; border: 1px solid rgba(249, 115, 22, 0.4); }
 
     .form-group { margin-bottom: 1rem; }
-    label { display: block; font-weight: 600; font-size: 0.88rem; margin-bottom: 0.35rem; color: #e2e8f0; }
+    label.field-label { display: block; font-weight: 600; font-size: 0.88rem; margin-bottom: 0.35rem; color: #e2e8f0; }
 
-    input, select, textarea {
+    input[type="text"], input[type="tel"], input[type="password"], select, textarea {
       width: 100%; padding: 0.68rem 0.85rem; border: 1px solid var(--border);
       border-radius: 10px; font-family: inherit; font-size: 0.92rem;
-      background: #040917; color: #fff;
+      background: #060d1f; color: #fff;
     }
 
-    input:focus, select:focus, textarea:focus {
+    input[type="text"]:focus, input[type="tel"]:focus, input[type="password"]:focus, select:focus, textarea:focus {
       outline: none; border-color: var(--orange); box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.22);
+    }
+
+    .team-checkbox-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.6rem;
+      margin-top: 0.35rem;
+    }
+
+    .team-option {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.65rem 0.8rem;
+      border-radius: 10px;
+      background: #060d1f;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: #e2e8f0;
+      transition: all 0.18s ease;
+    }
+
+    .team-option:hover {
+      border-color: var(--orange);
+      background: var(--surface-soft);
+    }
+
+    .team-option.selected {
+      border-color: var(--orange);
+      background: var(--orange-soft);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .team-option input[type="checkbox"] {
+      width: 17px;
+      height: 17px;
+      accent-color: var(--orange);
+      cursor: pointer;
+      flex-shrink: 0;
     }
 
     .alert { padding: 0.9rem 1rem; border-radius: 11px; font-size: 0.9rem; margin-bottom: 1rem; }
@@ -217,12 +244,12 @@
     .phone-link:hover { text-decoration: underline; }
 
     .payment-box {
-      background: var(--surface-soft); border: 1px dashed rgba(249, 115, 22, 0.6);
+      background: var(--surface-soft); border: 1px dashed rgba(249, 115, 22, 0.55);
       border-radius: 12px; padding: 1rem; margin-bottom: 1.15rem;
     }
     .payment-row { margin-bottom: 0.45rem; font-size: 0.9rem; }
     .payment-row:last-child { margin-bottom: 0; }
-    code { background: rgba(0,0,0,0.45); padding: 0.15rem 0.45rem; border-radius: 6px; color: #fdba74; }
+    code { background: rgba(0,0,0,0.4); padding: 0.15rem 0.45rem; border-radius: 6px; color: #fdba74; }
 
     .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin-bottom: 1.25rem; }
     .stat-box { background: var(--surface-soft); border: 1px solid var(--border); border-radius: 12px; padding: 1rem; }
@@ -236,7 +263,6 @@
     .team-group-card {
       background: var(--surface-soft);
       border: 1px solid var(--border);
-      border-left: 4px solid var(--orange);
       border-radius: 12px;
       padding: 1rem;
       margin-bottom: 1rem;
@@ -247,15 +273,23 @@
       align-items: center;
       justify-content: space-between;
       gap: 0.75rem;
+      flex-wrap: wrap;
       margin-bottom: 0.65rem;
       padding-bottom: 0.5rem;
       border-bottom: 1px solid rgba(148, 163, 184, 0.18);
     }
 
+    .team-header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
     .telegram-banner {
       margin-top: 1.25rem;
-      background: linear-gradient(135deg, #091e4a 0%, #040917 65%, rgba(249, 115, 22, 0.25) 100%);
-      border: 1px solid rgba(249, 115, 22, 0.5);
+      background: linear-gradient(135deg, #0b245b 0%, #060d1f 65%, rgba(249, 115, 22, 0.25) 100%);
+      border: 1px solid rgba(249, 115, 22, 0.45);
       color: #fff; border-radius: var(--radius); padding: 1.25rem 1.4rem;
       display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
     }
@@ -280,7 +314,7 @@
       margin: 2.5rem auto;
       text-align: center;
       background: var(--surface);
-      border: 1px solid rgba(249, 115, 22, 0.55);
+      border: 1px solid rgba(249, 115, 22, 0.5);
       border-radius: 18px;
       padding: 2.25rem 1.5rem;
       box-shadow: var(--shadow);
@@ -310,7 +344,7 @@
   </header>
 
   <main>
-    <!-- FULL SITE CLOSED OVERLAY -->
+    <!-- FULL SITE CLOSED OVERLAY (SHOWN ON PUBLIC PAGES WHEN ADMIN CLOSES SITE) -->
     <div id="site-closed-screen" class="site-closed-banner hidden">
       <span class="pill pill-closed" style="margin-bottom: 0.9rem;">Website Temporarily Closed</span>
       <h2 style="font-size: 1.55rem; margin-bottom: 0.65rem;">ADUCSF Portal is Currently Closed</h2>
@@ -330,7 +364,7 @@
         <h1>Welcome to ADUCSF. <span>Grow & Serve Together.</span></h1>
         <p>
           Connect with fellowship teams, register once as a member, check fellowship retreat status,
-          and reach GFL or Main Leaders and Fellowship team leaders directly.
+          and reach GFL advisors or fellowship team leaders directly.
         </p>
         <div class="hero-actions">
           <button class="btn btn-orange" onclick="navigate('register')">Register as Member →</button>
@@ -343,7 +377,7 @@
         <div class="card">
           <h3>Fellowship Registration</h3>
           <p class="muted" style="margin-bottom: 1rem;">
-            One-time registration per person. Submit your student details and choose your preferred team or ministry.
+            One-time registration per person. Choose up to 2 teams or ministries that fit your calling.
           </p>
           <button class="btn btn-orange btn-sm" onclick="navigate('register')">Open Form</button>
         </div>
@@ -362,7 +396,7 @@
         <div class="card">
           <h3>GF & Team Leaders</h3>
           <p class="muted" style="margin-bottom: 1rem;">
-            View direct phone numbers for GF members, ministry team leaders, payment details, and our Telegram group.
+            View direct phone numbers for GF members, Fellowship team leaders, payment details, and our Telegram group.
           </p>
           <button class="btn btn-primary btn-sm" onclick="navigate('contacts')">View Contacts</button>
         </div>
@@ -386,27 +420,27 @@
 
     <!-- MEMBER REGISTRATION PAGE -->
     <section id="page-register" class="page">
-      <div class="card" style="max-width: 680px; margin: 0 auto;">
+      <div class="card" style="max-width: 720px; margin: 0 auto;">
         <h2>ADUCSF Fellowship Member Registration</h2>
         <p class="muted" style="margin-bottom: 1.25rem;">
-          Each person can register only once. Duplicate phone numbers or full names are automatically blocked.
+          Each person can register only once and can select a <strong>maximum of 2 teams</strong>.
         </p>
 
         <div id="member-alert"></div>
 
         <form id="memberForm">
           <div class="form-group">
-            <label for="mFullName">Full Name *</label>
+            <label class="field-label" for="mFullName">Full Name *</label>
             <input type="text" id="mFullName" required placeholder="Enter full name" />
           </div>
 
           <div class="grid-2">
             <div class="form-group">
-              <label for="mPhone">Phone Number *</label>
+              <label class="field-label" for="mPhone">Phone Number *</label>
               <input type="tel" id="mPhone" required placeholder="e.g. 09..." />
             </div>
             <div class="form-group">
-              <label for="mGender">Gender *</label>
+              <label class="field-label" for="mGender">Gender *</label>
               <select id="mGender" required>
                 <option value="">Select gender</option>
                 <option value="Male">Male</option>
@@ -417,11 +451,11 @@
 
           <div class="grid-2">
             <div class="form-group">
-              <label for="mDepartment">Department *</label>
+              <label class="field-label" for="mDepartment">Department *</label>
               <input type="text" id="mDepartment" required placeholder="e.g. Computer Science" />
             </div>
             <div class="form-group">
-              <label for="mYear">Academic Year *</label>
+              <label class="field-label" for="mYear">Academic Year *</label>
               <select id="mYear" required>
                 <option value="">Select year</option>
                 <option value="1st Year">1st Year</option>
@@ -434,18 +468,23 @@
           </div>
 
           <div class="form-group">
-            <label for="mTeam">Preferred Team / Ministry *</label>
-            <select id="mTeam" required>
-              <option value="">Select a team</option>
-              <option value="Evangelism Mobilizers Team">Evangelism Mobilizers Team</option>
-              <option value="Worship Team">Worship Team</option>
-              <option value="Pray Mobilizer Team">Pray Mobilizer Team</option>
-              <option value="Love and Care Team">Love and Care Team</option>
-              <option value="Fund Team">Fund Team</option>
-              <option value="Digital Media Team">Digital Media Team</option>
-              <option value="Natanim Team">Natanim Team</option>
-              <option value="General Fellowship Member">General Fellowship Member</option>
-            </select>
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap;">
+              <label class="field-label" style="margin-bottom: 0;">Preferred Team / Ministry (Max 2 Teams) *</label>
+              <span id="team-selection-counter" class="pill pill-orange">0 / 2 Selected</span>
+            </div>
+            <p class="muted" style="font-size: 0.82rem; margin-top: 0.25rem; margin-bottom: 0.55rem;">
+              Select at least 1 team and up to 2 teams.
+            </p>
+            <div class="team-checkbox-grid" id="teamCheckboxGroup">
+              <label class="team-option"><input type="checkbox" name="mTeam" value="Evangelism Mobilizers Team" /> <span>Evangelism Mobilizers Team</span></label>
+              <label class="team-option"><input type="checkbox" name="mTeam" value="Worship Team" /> <span>Worship Team</span></label>
+              <label class="team-option"><input type="checkbox" name="mTeam" value="Pray Mobilizer Team" /> <span>Pray Mobilizer Team</span></label>
+              <label class="team-option"><input type="checkbox" name="mTeam" value="Love and Care Team" /> <span>Love and Care Team</span></label>
+              <label class="team-option"><input type="checkbox" name="mTeam" value="Fund Team" /> <span>Fund Team</span></label>
+              <label class="team-option"><input type="checkbox" name="mTeam" value="Digital Media Team" /> <span>Digital Media Team</span></label>
+              <label class="team-option"><input type="checkbox" name="mTeam" value="Natanim Team" /> <span>Natanim Team</span></label>
+              <label class="team-option"><input type="checkbox" name="mTeam" value="General Fellowship Member" /> <span>General Fellowship Member</span></label>
+            </div>
           </div>
 
           <button type="submit" class="btn btn-orange" id="memberSubmitBtn">Submit Registration</button>
@@ -481,30 +520,30 @@
 
           <form id="retreatForm">
             <div class="form-group">
-              <label for="rFullName">Full Name *</label>
+              <label class="field-label" for="rFullName">Full Name *</label>
               <input type="text" id="rFullName" required placeholder="Enter full name" />
             </div>
 
             <div class="grid-2">
               <div class="form-group">
-                <label for="rPhone">Phone Number *</label>
+                <label class="field-label" for="rPhone">Phone Number *</label>
                 <input type="tel" id="rPhone" required placeholder="e.g. 09..." />
               </div>
               <div class="form-group">
-                <label for="rDepartment">Department & Year *</label>
+                <label class="field-label" for="rDepartment">Department & Year *</label>
                 <input type="text" id="rDepartment" required placeholder="e.g. Engineering - 3rd Year" />
               </div>
             </div>
 
             <div class="grid-2">
               <div class="form-group">
-                <label for="rMethod">Payment Method *</label>
+                <label class="field-label" for="rMethod">Payment Method *</label>
                 <select id="rMethod" required>
                   <option value="CBE" selected>CBE (1000743110491)</option>
                 </select>
               </div>
               <div class="form-group">
-                <label for="rTxRef">Transaction Reference / Receipt Code *</label>
+                <label class="field-label" for="rTxRef">Transaction Reference / Receipt Code *</label>
                 <input type="text" id="rTxRef" required placeholder="Enter transaction ID / reference" />
               </div>
             </div>
@@ -520,7 +559,7 @@
       <div class="grid-2" style="margin-bottom: 1.25rem;">
         <div class="card">
           <h2>Contact Us (GF)</h2>
-          <p class="muted" style="margin-bottom: 0.75rem;">Reach out to Fellowship Main Leaders(GF) contacts:</p>
+          <p class="muted" style="margin-bottom: 0.75rem;">Reach out to General Fellowship Leaders (GFL) contacts:</p>
           <div class="contact-item">
             <span><strong>GF Minte</strong></span>
             <a class="phone-link" href="tel:0989386149">0989386149</a>
@@ -565,7 +604,7 @@
 
       <div class="card">
         <h2>Team Leaders</h2>
-        <p class="muted" style="margin-bottom: 0.85rem;">Direct contacts for ADUCSF ministry team leaders:</p>
+        <p class="muted" style="margin-bottom: 0.85rem;">Direct contacts for ADUCSF fellowship team leaders:</p>
         <div class="grid-3">
           <div class="card" style="box-shadow: none; background: var(--surface-soft);">
             <h3>Evangelism Mobilizers Team</h3>
@@ -642,17 +681,17 @@
       </div>
     </section>
 
-    <!-- ADMIN DASHBOARD PAGE -->
+    <!-- ADMIN DASHBOARD PAGE (ONLY PLACE WHERE REGISTERED RECORDS ARE SHOWN) -->
     <section id="page-admin" class="page">
       <div id="admin-login-card" class="card" style="max-width: 440px; margin: 0 auto;">
         <h2>ADUCSF Admin Dashboard Login</h2>
         <p class="muted" style="margin-bottom: 1rem;">
-          Only authorized admin can view registered members by team, counts, website lock, and retreat records.
+          Only authorized admin can view registered members by team, copy lists for team leaders, and manage retreat/site controls.
         </p>
         <div id="admin-login-alert"></div>
         <form id="adminLoginForm">
           <div class="form-group">
-            <label for="adminPasswordInput">Admin Password</label>
+            <label class="field-label" for="adminPasswordInput">Admin Password</label>
             <input type="password" id="adminPasswordInput" required placeholder="Enter admin password" />
           </div>
           <button type="submit" class="btn btn-orange" style="width: 100%;">Unlock Admin Dashboard</button>
@@ -664,15 +703,18 @@
           <div style="display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;">
             <div>
               <h2>ADUCSF Admin Controls</h2>
-              <p class="muted">Control full website open/close status, retreat registration, and view members grouped by team.</p>
+              <p class="muted">Control full website open/close status, retreat registration, and copy member lists to team leaders.</p>
             </div>
-            <button class="btn btn-outline" style="color: #f87171; border-color: #f87171;" onclick="logoutAdmin()">
-              Lock Dashboard
-            </button>
+            <div style="display: flex; gap: 0.55rem; flex-wrap: wrap;">
+              <button class="btn btn-primary btn-sm" onclick="exportMembersCsv()">Export CSV</button>
+              <button class="btn btn-outline" style="color: #f87171; border-color: #f87171;" onclick="logoutAdmin()">
+                Lock Dashboard
+              </button>
+            </div>
           </div>
 
           <!-- FULL WEBSITE OPEN / CLOSE CONTROL -->
-          <div style="margin-top: 1.1rem; padding: 1rem; border-radius: 12px; background: var(--surface-soft); border: 1px solid rgba(249, 115, 22, 0.4); display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;">
+          <div style="margin-top: 1.1rem; padding: 1rem; border-radius: 12px; background: var(--surface-soft); border: 1px solid rgba(249, 115, 22, 0.35); display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;">
             <div>
               <strong>Full Website Access:</strong>
               <span id="admin-site-status" class="pill pill-open" style="margin-left: 0.4rem;">Open (Live)</span>
@@ -720,10 +762,12 @@
           </div>
         </div>
 
-        <!-- MEMBERS GROUPED BY TEAM -->
+        <!-- MEMBERS GROUPED BY TEAM WITH COPY FOR LEADER BUTTON -->
         <div class="card" style="margin-bottom: 1.25rem;">
-          <h2>Registered Members Grouped by Team (Admin Only)</h2>
-          <p class="muted" style="margin-bottom: 1rem;">Each registered member is listed automatically under their selected team.</p>
+          <h2>Registered Members Grouped by Team (Send to Team Leaders)</h2>
+          <p class="muted" style="margin-bottom: 1rem;">
+            Click <strong>Copy List for Leader</strong> on any team to copy all members of that team and send them via Telegram or phone to the Team Leader.
+          </p>
           <div id="members-by-team-container">
             <p class="muted">Unlock admin to view team lists.</p>
           </div>
@@ -742,7 +786,7 @@
                   <th>Gender</th>
                   <th>Department</th>
                   <th>Year</th>
-                  <th>Team</th>
+                  <th>Selected Teams (Max 2)</th>
                   <th>Registered At</th>
                 </tr>
               </thead>
@@ -782,11 +826,14 @@
   <script>
     const DB_URL = "https://aducsf-app-default-rtdb.firebaseio.com";
     const ADMIN_PASSWORD = "Josina47";
+    const MAX_TEAMS = 2;
 
     let isSiteOpen = true;
     let isRetreatOpen = false;
     let isAdminAuthenticated = false;
     let currentPage = "home";
+    let cachedMembersRows = [];
+    let groupedTeamMembers = {};
 
     const TEAM_ORDER = [
       "Evangelism Mobilizers Team",
@@ -806,6 +853,55 @@
     function normalizeName(name) {
       return String(name || "").trim().toLowerCase().replace(/\s+/g, " ");
     }
+
+    function getSelectedTeams() {
+      return Array.from(document.querySelectorAll('input[name="mTeam"]:checked')).map((cb) => cb.value);
+    }
+
+    function updateTeamSelectionUI(alertMessage = "") {
+      const checkboxes = Array.from(document.querySelectorAll('input[name="mTeam"]'));
+      const selected = getSelectedTeams();
+      const counter = document.getElementById("team-selection-counter");
+      const alertBox = document.getElementById("member-alert");
+
+      if (counter) {
+        counter.textContent = `${selected.length} / ${MAX_TEAMS} Selected`;
+      }
+
+      checkboxes.forEach((cb) => {
+        const label = cb.closest(".team-option");
+        if (label) {
+          label.classList.toggle("selected", cb.checked);
+        }
+        if (selected.length >= MAX_TEAMS && !cb.checked) {
+          cb.disabled = true;
+          if (label) label.style.opacity = "0.55";
+        } else {
+          cb.disabled = false;
+          if (label) label.style.opacity = "1";
+        }
+      });
+
+      if (alertMessage && alertBox) {
+        alertBox.innerHTML = `<div class="alert alert-warning">${escapeHtml(alertMessage)}</div>`;
+      }
+    }
+
+    document.querySelectorAll('input[name="mTeam"]').forEach((cb) => {
+      cb.addEventListener("change", () => {
+        const selected = getSelectedTeams();
+        if (selected.length > MAX_TEAMS) {
+          cb.checked = false;
+          updateTeamSelectionUI("You can select a maximum of 2 teams only.");
+        } else {
+          const alertBox = document.getElementById("member-alert");
+          if (alertBox && alertBox.textContent.includes("maximum of 2 teams")) {
+            alertBox.innerHTML = "";
+          }
+          updateTeamSelectionUI();
+        }
+      });
+    });
 
     function applySiteVisibility() {
       const closedScreen = document.getElementById("site-closed-screen");
@@ -978,7 +1074,7 @@
       }
     };
 
-    // Member Form Submit with Duplicate Check
+    // Member Form Submit with Duplicate Check & Max 2 Teams Rule
     document.getElementById("memberForm").addEventListener("submit", async (e) => {
       e.preventDefault();
       const alertBox = document.getElementById("member-alert");
@@ -987,6 +1083,16 @@
 
       if (!isSiteOpen) {
         alertBox.innerHTML = `<div class="alert alert-danger">Website registration is currently closed by Admin.</div>`;
+        return;
+      }
+
+      const selectedTeams = getSelectedTeams();
+      if (selectedTeams.length === 0) {
+        alertBox.innerHTML = `<div class="alert alert-warning">Please select at least 1 team (up to a maximum of 2 teams).</div>`;
+        return;
+      }
+      if (selectedTeams.length > MAX_TEAMS) {
+        alertBox.innerHTML = `<div class="alert alert-warning">You can select a maximum of 2 teams only.</div>`;
         return;
       }
 
@@ -1021,7 +1127,8 @@
           gender: document.getElementById("mGender").value,
           department: document.getElementById("mDepartment").value.trim(),
           year: document.getElementById("mYear").value,
-          team: document.getElementById("mTeam").value,
+          teams: selectedTeams,
+          team: selectedTeams.join(", "),
           createdAt: new Date().toISOString()
         };
 
@@ -1033,8 +1140,9 @@
 
         if (!res.ok) throw new Error(`Server responded with status ${res.status}`);
 
-        alertBox.innerHTML = `<div class="alert alert-success">Registration submitted successfully! Welcome to ADUCSF (${escapeHtml(payload.team)}).</div>`;
+        alertBox.innerHTML = `<div class="alert alert-success">Registration submitted successfully! Welcome to ADUCSF (${escapeHtml(selectedTeams.join(" & "))}).</div>`;
         e.target.reset();
+        updateTeamSelectionUI();
         if (isAdminAuthenticated) loadAdminData();
       } catch (err) {
         const msg = err.name === "AbortError"
@@ -1144,6 +1252,67 @@
       document.getElementById("retreat-tbody").innerHTML = `<tr><td colspan="7" class="muted">Unlock admin to view records.</td></tr>`;
     };
 
+    window.copyTeamListForLeader = async function (teamName) {
+      const members = groupedTeamMembers[teamName] || [];
+      if (!members.length) {
+        alert(`No registered members under ${teamName} yet.`);
+        return;
+      }
+
+      const lines = [
+        `ADUCSF — ${teamName} Members (${members.length})`,
+        "----------------------------------------"
+      ];
+      members.forEach((m, index) => {
+        lines.push(`${index + 1}. ${m.fullName} | ${m.phone} | ${m.department} (${m.year}) | ${m.gender}`);
+      });
+      const textToCopy = lines.join("\n");
+
+      try {
+        await navigator.clipboard.writeText(textToCopy);
+        alert(`Copied ${members.length} member(s) for ${teamName}. You can now paste and send to the Team Leader.`);
+      } catch (_) {
+        const temp = document.createElement("textarea");
+        temp.value = textToCopy;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand("copy");
+        document.body.removeChild(temp);
+        alert(`Copied ${members.length} member(s) for ${teamName}.`);
+      }
+    };
+
+    window.exportMembersCsv = function () {
+      if (!cachedMembersRows.length) {
+        alert("No member records to export.");
+        return;
+      }
+      const headers = ["#", "Full Name", "Phone", "Gender", "Department", "Year", "Teams", "Registered At"];
+      const csvRows = [headers.join(",")];
+      cachedMembersRows.forEach((m, i) => {
+        const teams = extractMemberTeams(m).join(" & ") || m.team || "";
+        const row = [
+          i + 1,
+          `"${String(m.fullName || "").replace(/"/g, '""')}"`,
+          `"${String(m.phone || "").replace(/"/g, '""')}"`,
+          `"${String(m.gender || "").replace(/"/g, '""')}"`,
+          `"${String(m.department || "").replace(/"/g, '""')}"`,
+          `"${String(m.year || "").replace(/"/g, '""')}"`,
+          `"${String(teams).replace(/"/g, '""')}"`,
+          `"${String(formatDate(m.createdAt)).replace(/"/g, '""')}"`
+        ];
+        csvRows.push(row.join(","));
+      });
+
+      const blob = new Blob([csvRows.join("\n")], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "ADUCSF_Registered_Members.csv";
+      a.click();
+      URL.revokeObjectURL(url);
+    };
+
     function formatDate(iso) {
       if (!iso) return "-";
       const d = new Date(iso);
@@ -1158,30 +1327,48 @@
         .replace(/"/g, "&quot;");
     }
 
+    function extractMemberTeams(m) {
+      let rawList = [];
+      if (Array.isArray(m.teams) && m.teams.length) {
+        rawList = m.teams;
+      } else if (typeof m.team === "string" && m.team.trim()) {
+        rawList = m.team.split(",").map((s) => s.trim()).filter(Boolean);
+      }
+      return rawList
+        .slice(0, MAX_TEAMS)
+        .map((t) => (t === "Pray Team" ? "Pray Mobilizer Team" : t));
+    }
+
     function renderGroupedTeams(mRows) {
       const container = document.getElementById("members-by-team-container");
-      if (!mRows.length) {
-        container.innerHTML = `<p class="muted">No members registered yet.</p>`;
-        return;
-      }
-
-      const grouped = {};
-      TEAM_ORDER.forEach((t) => { grouped[t] = []; });
+      groupedTeamMembers = {};
+      TEAM_ORDER.forEach((t) => { groupedTeamMembers[t] = []; });
 
       mRows.forEach((m) => {
-        const teamName = (m.team === "Pray Team") ? "Pray Mobilizer Team" : (m.team || "General Fellowship Member");
-        if (!grouped[teamName]) grouped[teamName] = [];
-        grouped[teamName].push(m);
+        const teams = extractMemberTeams(m);
+        const targetTeams = teams.length ? teams : ["General Fellowship Member"];
+        targetTeams.forEach((teamName) => {
+          if (!groupedTeamMembers[teamName]) groupedTeamMembers[teamName] = [];
+          groupedTeamMembers[teamName].push(m);
+        });
       });
 
-      const allTeams = Object.keys(grouped);
+      const allTeams = Object.keys(groupedTeamMembers);
       container.innerHTML = allTeams.map((teamName) => {
-        const members = grouped[teamName];
+        const members = groupedTeamMembers[teamName];
+        const encodedTeam = encodeURIComponent(teamName);
         return `
           <div class="team-group-card">
             <div class="team-group-header">
-              <h3 style="margin-bottom: 0; color: #fff;">${escapeHtml(teamName)}</h3>
-              <span class="pill pill-orange">${members.length} Member${members.length === 1 ? "" : "s"}</span>
+              <div style="display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap;">
+                <h3 style="margin-bottom: 0; color: #fff;">${escapeHtml(teamName)}</h3>
+                <span class="pill pill-orange">${members.length} Member${members.length === 1 ? "" : "s"}</span>
+              </div>
+              <div class="team-header-actions">
+                <button class="btn btn-orange btn-sm" onclick="copyTeamListForLeader(decodeURIComponent('${encodedTeam}'))">
+                  Copy List for Leader
+                </button>
+              </div>
             </div>
             ${members.length ? `
               <div class="table-wrap" style="margin-top: 0;">
@@ -1229,6 +1416,7 @@
 
         const mRows = Object.values(mData).reverse();
         const rRows = Object.values(rData).reverse();
+        cachedMembersRows = mRows;
 
         const uniqueKeys = new Set();
         [...mRows, ...rRows].forEach((person) => {
@@ -1244,17 +1432,20 @@
 
         const mBody = document.getElementById("members-tbody");
         mBody.innerHTML = mRows.length
-          ? mRows.map((m, idx) => `
-              <tr>
-                <td>${idx + 1}</td>
-                <td>${escapeHtml(m.fullName)}</td>
-                <td>${escapeHtml(m.phone)}</td>
-                <td>${escapeHtml(m.gender)}</td>
-                <td>${escapeHtml(m.department)}</td>
-                <td>${escapeHtml(m.year)}</td>
-                <td>${escapeHtml(m.team)}</td>
-                <td>${escapeHtml(formatDate(m.createdAt))}</td>
-              </tr>`).join("")
+          ? mRows.map((m, idx) => {
+              const teamsLabel = extractMemberTeams(m).join(", ") || m.team || "-";
+              return `
+                <tr>
+                  <td>${idx + 1}</td>
+                  <td>${escapeHtml(m.fullName)}</td>
+                  <td>${escapeHtml(m.phone)}</td>
+                  <td>${escapeHtml(m.gender)}</td>
+                  <td>${escapeHtml(m.department)}</td>
+                  <td>${escapeHtml(m.year)}</td>
+                  <td>${escapeHtml(teamsLabel)}</td>
+                  <td>${escapeHtml(formatDate(m.createdAt))}</td>
+                </tr>`;
+            }).join("")
           : `<tr><td colspan="8" class="muted">No member records yet.</td></tr>`;
 
         const rBody = document.getElementById("retreat-tbody");
@@ -1275,6 +1466,7 @@
       }
     }
 
+    updateTeamSelectionUI();
     fetchSiteStatus();
     fetchRetreatStatus();
     fetchMaintenanceDate();
